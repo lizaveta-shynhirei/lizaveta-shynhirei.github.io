@@ -2853,3 +2853,27 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+
+
+/* MATLAB Portfolio Graphs */
+
+.portfolio .portfolio-item .portfolio-img {
+  height: 300px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.portfolio .portfolio-item .portfolio-img img {
+  width: 100%;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center;
+  display: block;
+}
+
+.portfolio .portfolio-item .portfolio-card {
+  height: 100%;
+}
