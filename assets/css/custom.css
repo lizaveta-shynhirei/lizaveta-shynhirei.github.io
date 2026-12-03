@@ -1,0 +1,585 @@
+/* Task 2 - Typography and colour palette */
+
+:root {
+  --default-font: "Arial", Helvetica, sans-serif;
+  --heading-font: "Arial", Helvetica, sans-serif;
+  --nav-font: "Arial", Helvetica, sans-serif;
+
+  --background-color: #0d0d0d;
+  --default-color: #d4d4d4;
+  --heading-color: #f5f5f5;
+  --accent-color: #29466b;
+  --surface-color: #1c1c1c;
+  --contrast-color: #ffffff;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #d4d4d4;
+  font-family: var(--default-font);
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  color: #f5f5f5;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 46px;
+}
+
+h2 {
+  font-size: 34px;
+}
+
+h3 {
+  font-size: 26px;
+}
+
+h4 {
+  font-size: 22px;
+}
+
+h5 {
+  font-size: 19px;
+}
+
+h6 {
+  font-size: 16px;
+}
+
+p {
+  color: #c4c4c4;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.light-background {
+  --background-color: #171717;
+  --surface-color: #242424;
+  --default-color: #d4d4d4;
+  --heading-color: #ffffff;
+}
+
+.dark-background {
+  --background-color: #0a0a0a;
+  --default-color: #d4d4d4;
+  --heading-color: #ffffff;
+  --surface-color: #1c1c1c;
+}
+/* Task 3 - Buttons and links */
+
+a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+main a:not(.btn):hover {
+  color: #a4b9d4;
+  text-decoration: underline;
+}
+
+button,
+.btn,
+.hero .btn,
+input[type="submit"] {
+  border-radius: 12px;
+  padding: 14px 28px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover,
+.btn:hover,
+.hero .btn:hover,
+input[type="submit"]:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  background-color: #365578;
+  color: #ffffff;
+}
+
+button:active,
+.btn:active,
+.hero .btn:active,
+input[type="submit"]:active {
+  transform: scale(0.96);
+  background-color: #192e4d;
+  color: #ffffff;
+}
+.hero .btn {
+  border-radius: 12px !important;
+  padding: 14px 28px !important;
+  transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+  background-color: #365578 !important;
+  color: #ffffff !important;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #00000080;
+}
+
+.hero .btn:active {
+  transform: scale(0.95);
+}
+
+/* Task 4 - Spacing and layout */
+
+/* About section */
+
+#about {
+  padding-top: 40px;
+  padding-bottom: 70px;
+}
+
+#about > .container {
+  background-color: #191919;
+  padding: 35px;
+  margin-bottom: 30px;
+  border: 1px solid #333333;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Resume section */
+
+#resume {
+  padding-top: 40px;
+  padding-bottom: 70px;
+}
+
+#resume > .container {
+  background-color: #191919;
+  padding: 35px;
+  margin-bottom: 30px;
+  border: 1px solid #333333;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.resume .resume-item {
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+}
+
+/* Portfolio section */
+
+#portfolio {
+  padding-top: 40px;
+  padding-bottom: 70px;
+}
+
+#portfolio > .container {
+  background-color: #191919;
+  padding: 30px;
+  margin-bottom: 30px;
+  border: 1px solid #333333;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.portfolio .portfolio-card {
+  background-color: #242424;
+  border: 1px solid #383838;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  #about > .container,
+  #resume > .container,
+  #portfolio > .container {
+    padding: 18px;
+    border-radius: 12px;
+  }
+}
+
+/* Task 4 - Layout refinement */
+
+#about > .container,
+#resume > .container {
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid #2e2e2e;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#about > .container.section-title,
+#resume > .container.section-title,
+#portfolio > .container.section-title {
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 15px 12px 25px;
+  margin-bottom: 15px;
+}
+
+#about,
+#resume,
+#portfolio {
+  padding-top: 30px;
+}
+
+/* Task 5 - Navigation bar */
+
+#header {
+  background-color: #141414;
+  border-bottom: 1px solid #383838;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+
+  --nav-color: #d4d4d4;
+  --nav-hover-color: #ffffff;
+}
+
+@media (min-width: 1200px) {
+
+  #navmenu {
+    background-color: #202020;
+    border-radius: 12px;
+    padding: 5px 15px;
+  }
+
+  #navmenu > ul > li > a.active {
+    background-color: #192e4d;
+    color: #ffffff;
+    border-radius: 8px;
+  }
+
+  #navmenu > ul > li > a::before {
+    display: none;
+  }
+
+}
+
+/* Task 5 - Footer */
+
+#footer {
+  background-color: #171717;
+  border-top: 1px solid #383838;
+  padding: 25px 0;
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.3);
+}
+
+#footer .copyright {
+  color: #bdbdbd;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* Task 6 - Contrast and readability */
+
+#about,
+#resume,
+#portfolio {
+  --accent-color: #91a7c3;
+}
+
+#about a {
+  color: #91a7c3;
+}
+
+#about a:hover {
+  color: #ffffff;
+}
+
+.hero h1 span,
+.hero .typed {
+  color: #8299b8;
+}
+
+.hero .btn-outline,
+.hero .btn-outline-primary {
+  color: #ffffff;
+}
+
+#contact button[type="submit"],
+.contact button[type="submit"] {
+  background-color: #192e4d;
+  color: #ffffff;
+  border-radius: 12px;
+}
+
+#contact button[type="submit"]:hover,
+.contact button[type="submit"]:hover {
+  background-color: #304969;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #91a7c3;
+  outline-offset: 4px;
+}
+
+/* Final refinement - Navigation and buttons */
+
+#navmenu {
+  --nav-hover-color: #ffffff;
+}
+
+@media (min-width: 1200px) {
+
+  #navmenu {
+    padding: 8px 18px;
+    border: 1px solid #383838;
+    border-radius: 14px;
+  }
+
+  #navmenu > ul > li > a {
+    padding: 10px 15px !important;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+
+  #navmenu > ul > li > a.active {
+    background-color: #345477;
+    color: #ffffff;
+    border: 1px solid #56708e;
+  }
+
+  #navmenu > ul > li > a:hover {
+    background-color: #303030;
+    color: #ffffff;
+  }
+}
+
+/* About buttons */
+
+#about a[href*="portfolio"] {
+  background-color: #345477 !important;
+  color: #ffffff !important;
+  border: 1px solid #56708e;
+  border-radius: 10px;
+  padding: 12px 20px;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+}
+
+#about a[href*="portfolio"]:hover {
+  background-color: #45688d !important;
+  transform: translateY(-3px);
+}
+
+#about a[href*="portfolio"]:active {
+  transform: scale(0.96);
+}
+
+#about a[href*="resume"],
+#about a.btn-outline,
+#about a.btn-link {
+  color: #e0e0e0 !important;
+  border: 1px solid #626b78;
+  border-radius: 10px;
+  padding: 12px 20px;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+}
+
+#about a[href*="resume"]:hover,
+#about a.btn-outline:hover,
+#about a.btn-link:hover {
+  background-color: #345477;
+  color: #ffffff !important;
+}
+
+/* Main page buttons */
+
+.hero .btn-primary {
+  background-color: #345477 !important;
+  color: #ffffff !important;
+}
+
+.hero .btn-outline,
+.hero .btn-outline-primary {
+  color: #e0e0e0 !important;
+  border-color: #56708e !important;
+}
+
+/* Complementary Task 1 - Lists */
+
+/* Unordered list */
+
+.services-page main ul {
+  list-style-type: square;
+  padding-left: 25px;
+  margin-top: 20px;
+}
+
+.services-page main ul li {
+  margin-bottom: 12px;
+  color: #e0e0e0;
+}
+
+.services-page main ul li::marker {
+  color: #8299b8;
+  font-size: 18px;
+}
+
+/* Nested list */
+
+.services-page main ul ul {
+  list-style-type: none;
+  background-color: #292929;
+  border-left: 2px solid #626b78;
+  border-radius: 6px;
+  padding: 12px 15px;
+  margin: 12px 0;
+}
+
+.services-page main ul ul li {
+  color: #bdbdbd;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.services-page main ul ul li::before {
+  content: "— ";
+  color: #aaaaaa;
+}
+
+/* Ordered list */
+
+.services-page main ol {
+  list-style: none;
+  counter-reset: steps;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.services-page main ol > li {
+  counter-increment: steps;
+  position: relative;
+  padding-left: 48px;
+  min-height: 34px;
+  margin-bottom: 14px;
+  color: #e0e0e0;
+}
+
+.services-page main ol > li::before {
+  content: counter(steps, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-color: #345477;
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  text-align: center;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+/* List content blocks */
+
+.services-page main div:has(> ul),
+.services-page main div:has(> ol) {
+  background-color: #1c1c1c !important;
+  border: 1px solid #383838;
+  border-radius: 12px !important;
+  padding: 25px;
+  box-shadow: 0 5px 15px #00000040;
+}
+
+/* Complementary Task 2 - Table */
+
+.services-page main table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid #424242;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 25px;
+  margin-bottom: 35px;
+
+  --bs-table-color: #f5f5f5;
+  --bs-table-border-color: #383838;
+}
+
+/* Table header */
+
+.services-page main table th {
+  background-color: #263b54 !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 18px;
+  text-align: center;
+  vertical-align: middle;
+  box-shadow: none;
+}
+
+/* Table cells */
+
+.services-page main table td {
+  color: #e0e0e0;
+  padding: 18px;
+  text-align: center;
+  vertical-align: middle;
+  border-color: #383838;
+  box-shadow: none;
+  transition: background-color 0.3s ease;
+}
+
+/* Zebra style */
+
+.services-page main table tbody tr:nth-child(odd) td {
+  background-color: #191919;
+}
+
+.services-page main table tbody tr:nth-child(even) td {
+  background-color: #292929;
+}
+
+/* Hover effect */
+
+.services-page main table tbody tr:hover td {
+  background-color: #344052;
+  color: #ffffff;
+}
+
+/* Final footer design */
+
+#footer {
+  background-color: #202020;
+  border-top: 2px solid #424242;
+  padding: 30px 0;
+  box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.4);
+}
+
+#footer .copyright {
+  color: #f5f5f5;
+}
+
+#footer .social-links a {
+  background-color: #292929;
+  color: #eeeeee;
+  border: 1px solid #555555;
+  border-radius: 8px;
+  width: 42px;
+  height: 42px;
+  margin: 0 6px;
+  transition: all 0.3s ease;
+}
+
+#footer .social-links a:hover {
+  background-color: #345477;
+  color: #ffffff;
+  border-color: #56708e;
+  transform: translateY(-3px);
+}
+
+#footer .credits a {
+  color: #91a7c3;
+}
